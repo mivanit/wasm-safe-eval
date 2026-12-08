@@ -65,3 +65,9 @@ result = safe_func_call(
 assert result.result == 3
 assert result.returncode == 0
 ```
+
+# Licenses
+
+The Python code here is under the GPL-3.0 (see [`LICENSE`](LICENSE)).
+
+The package ships a prebuilt `wasm_safe_eval/rustpython.wasm`, which is not our work: it is [RustPython](https://github.com/RustPython/RustPython) (MIT License) built unmodified from the tag in `pyproject.toml`, with the Python standard library frozen in (PSF License). Both license texts, and what else the binary contains, are in [`wasm_safe_eval/THIRD_PARTY_NOTICES.txt`](wasm_safe_eval/THIRD_PARTY_NOTICES.txt), which is installed next to the binary.
